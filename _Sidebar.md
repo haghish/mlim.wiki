@@ -1,6 +1,6 @@
 
 
-<img src='https://github.com/haghish/mlim/blob/main/man/figures/mlim.png' align="center" height="250" />
+<img src='https://github.com/haghish/mlim/blob/main/man/figures/mlim.png' align="center" height="300" />
 
 ---
 
