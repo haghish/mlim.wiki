@@ -1,4 +1,6 @@
-![mlim logo](https://github.com/haghish/mlim/blob/main/man/figures/mlim.png)
+
+
+<img src='https://github.com/haghish/mlim/blob/main/man/figures/mlim.png' align="center" height="200" />
 
 ---
 
