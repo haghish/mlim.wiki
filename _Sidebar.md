@@ -1,10 +1,11 @@
 
 
-<img src='https://github.com/haghish/mlim/blob/main/man/figures/mlim.png' align="center" height="300" />
+<img src='https://github.com/haghish/mlim/blob/main/man/figures/mlim.png' align="center" height="270" />
 
 ---
 
 - [[Home]]
+<!--
 - [Journal Article](http://www.stata-journal.com/article.html?article=pr0064)
 - [MarkDoc `mini` (**NEW!**)](https://github.com/haghish/markdoc/wiki/mini)
     - [`mini` example](https://github.com/haghish/markdoc/wiki/mini-example)
@@ -32,3 +33,4 @@
     - [MarkDoc Workshop](https://github.com/haghish/markdoc/wiki/Workshop)
 - Advanced
     - [[Package-Structure]]
+-->
