@@ -8,9 +8,9 @@
 <!--
 - [Journal Article](http://www.stata-journal.com/article.html?article=pr0064)
 - [MarkDoc `mini` (**NEW!**)](https://github.com/haghish/markdoc/wiki/mini)
-    - [`mini` example](https://github.com/haghish/markdoc/wiki/mini-example) -->
+    - [`mini` example](https://github.com/haghish/markdoc/wiki/mini-example) 
 - [[Installation]] 
-<!--
+
     - [`weave setup`](https://github.com/haghish/markdoc/wiki/weave-setup)
 - [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
 - Features
