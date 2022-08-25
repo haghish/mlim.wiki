@@ -9,14 +9,18 @@ rm(list = ls())
 library(mlim)
 data("iris")
 
+# reduce the size of the package for faster testing
+df <- iris[1:100, c(1,2,5)]
+
 # Add artifitial missing data
 # ===============================================================================
-irisNA <- mlim.na(iris, p = 0.5, stratify = TRUE, seed = 2022)
+dfNA <- mlim.na(df, p = 0.15, stratify = TRUE, seed = 2022)
 
 # Single imputation with mlim, giving it 180 seconds to fine-tune each imputation
 # ===============================================================================
-MLIM <- mlim(irisNA, m=1, seed = 2022, tuning_time = 180) 
-print(MLIMerror <- mlim.error(MLIM, irisNA, iris))
+MLIM <- mlim(dfNA, m=1, seed = 2022, tuning_time = 180) 
+print(MLIMerror <- mlim.error(MLIM, dfNA, df))
 
-
+GBM <- mlim(dfNA, m=1, algos = "GBM", seed = 2022, tuning_time = 180) 
+print(MLIMerror <- mlim.error(GBM, dfNA, df))
 ```
