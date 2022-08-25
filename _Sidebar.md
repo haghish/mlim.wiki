@@ -6,6 +6,7 @@
 
 - [[Home]]
 - [[Torture tests]]
+    - [general tests](https://github.com/haghish/mlim/wiki/general-tests) 
 <!--
 - [Journal Article](http://www.stata-journal.com/article.html?article=pr0064)
 - [MarkDoc `mini` (**NEW!**)](https://github.com/haghish/markdoc/wiki/mini)
