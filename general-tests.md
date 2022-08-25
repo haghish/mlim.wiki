@@ -18,7 +18,7 @@ dfNA <- mlim.na(df, p = 0.15, stratify = TRUE, seed = 2022)
 
 # Single imputation with mlim, giving it 180 seconds to fine-tune each imputation
 # ===============================================================================
-MLIM <- mlim(dfNA, m=1, seed = 2022, tuning_time = 180) 
+MLIM <- mlim(dfNA, m=1, seed = 2022) 
 print(MLIMerror <- mlim.error(MLIM, dfNA, df))
 
 GBM <- mlim(dfNA, m=1, algos = "GBM", seed = 2022, tuning_time = 180) 
